@@ -1,0 +1,17 @@
+results/
+*.csv
+*.png
+build/
+.venv/
+__pycache__/
+*.pyc
+docs/
+.DS_Store
+*.tar.gz
+*.tgz
+*.zip
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
