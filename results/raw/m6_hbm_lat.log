@@ -1,0 +1,7 @@
+[M6] stride=2048half done
+[M6] stride=4096half done
+[M6] stride=8192half done
+[M6] stride=32768half done
+[M6] stride=131072half done
+[M6] stride=262144half done
+[M6] 6 strides × 64 samples chain=1024 → /data/home/2300015881/scow/mubench_A/results/raw/m6_hbm_lat.csv

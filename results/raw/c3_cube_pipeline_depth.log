@@ -1,0 +1,6 @@
+[C3] K=1 done
+[C3] K=2 done
+[C3] K=4 done
+[C3] K=8 done
+[C3] K=16 done
+[C3] Ks={1,2,4,8,16} each 32 samples → /data/home/2300015881/scow/mubench_A/results/raw/c3_cube_pipeline_depth.csv

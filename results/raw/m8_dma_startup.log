@@ -1,0 +1,10 @@
+[M8] halfCount=1 done
+[M8] halfCount=2 done
+[M8] halfCount=4 done
+[M8] halfCount=8 done
+[M8] halfCount=16 done
+[M8] halfCount=64 done
+[M8] halfCount=256 done
+[M8] halfCount=1024 done
+[M8] halfCount=4096 done
+[M8] 9 sizes × 64 samples → /data/home/2300015881/scow/mubench_A/results/raw/m8_dma_startup.csv

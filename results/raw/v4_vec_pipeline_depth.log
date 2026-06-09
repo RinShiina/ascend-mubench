@@ -1,0 +1,7 @@
+[V4] K=1 done
+[V4] K=2 done
+[V4] K=4 done
+[V4] K=8 done
+[V4] K=16 done
+[V4] K=32 done
+[V4] Ks={1,2,4,8,16,32}, each 64 samples → /data/home/2300015881/scow/mubench_A/results/raw/v4_vec_pipeline_depth.csv

@@ -1,8 +1,8 @@
 results/*
 !results/figures/
-results/figures/*
-!results/figures/*.png
-*.csv
+!results/raw/
+!results/params.json
+!results/summary.csv
 build/
 .venv/
 __pycache__/

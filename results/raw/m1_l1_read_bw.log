@@ -1,0 +1,6 @@
+[M1] size=4096B done
+[M1] size=8192B done
+[M1] size=16384B done
+[M1] size=32768B done
+[M1] size=65536B done
+[M1] 5 sizes × 32 samples → /data/home/2300015881/scow/mubench_A/results/raw/m1_l1_read_bw.csv

@@ -1,0 +1,22 @@
+code,desc,chain_len,scalar_median
+S1,scalar add latency (sys cycles),1024.0,0.22265625
+S2,scalar 4-lane throughput; output = sys cycles per chain (no baseline subtraction; per-op = cycles/(4·CHAIN_LEN)),1024.0,0.2509765625
+S3,scalar load/store latency (sys cycles),1024.0,
+V1,vector fp32 add latency (sys cycles),1024.0,0.6396484375
+V2,vector fp32 mul latency (sys cycles),1024.0,0.6669921875
+V3,vector 4-lane throughput; output = sys cycles per chain (no baseline subtraction; per-op = cycles/(4·CHAIN_LEN)),1024.0,2.66796875
+V4,vector pipeline depth (cycles vs K),1024.0,
+V5,"vector 寄存器访问延迟 (= ROT=1 依赖延迟; cycles/Add vs ROT sweep 佐证, 必要时减大 ROT 平台值)",1024.0,
+C1,cube single tile latency (sys cycles),1024.0,1.4921875
+C2,"cube LANES-lane throughput; output = sys cycles per chain (no baseline subtraction; per-MAC = cycles/(LANES·CHAIN_LEN·M·N·K), 含 WAW 下界)",1024.0,0.224609375
+C3,cube pipeline depth (cycles vs K),1024.0,
+C4,"MTE1/Fixpipe 通道 issue interval (L1→L0A/L1→L0B/L0C→GM, sys cycles; 非 cache lookup)",1024.0,
+C5,cube M/N/K scaling (cycles),1024.0,
+M1,L1 read bandwidth (GB/s),1.0,447.1023684711975
+M2,L1 write bandwidth (GB/s),1.0,288.1486010558956
+M3,L0A bandwidth (GB/s),1.0,447.1023684711975
+M4,L0B bandwidth (GB/s),1.0,226.45444636852864
+M5,L0C bandwidth (GB/s),1.0,73.00907548546614
+M6,"HBM first-byte latency (sys cycles), by stride sweep",1024.0,8.15380859375
+M7,buffer capacity (KB declared vs observed),1.0,
+M8,DMA startup overhead (sys cycles),1.0,

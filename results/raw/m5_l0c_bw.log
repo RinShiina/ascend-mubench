@@ -1,0 +1,7 @@
+[M5] size=4096B (M=16 N=64) done
+[M5] size=8192B (M=16 N=128) done
+[M5] size=16384B (M=16 N=256) done
+[M5] size=32768B (M=32 N=256) done
+[M5] size=65536B (M=64 N=256) done
+[M5] size=131072B (M=128 N=256) done
+[M5] 6 sizes × 32 samples → /data/home/2300015881/scow/mubench_A/results/raw/m5_l0c_bw.csv

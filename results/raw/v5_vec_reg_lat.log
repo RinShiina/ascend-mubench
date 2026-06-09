@@ -1,0 +1,8 @@
+[V5] rot=1 done
+[V5] rot=2 done
+[V5] rot=3 done
+[V5] rot=4 done
+[V5] rot=6 done
+[V5] rot=8 done
+[V5] rot=16 done
+[V5] Rots={1,2,3,4,6,8,16}, each 256 samples → /data/home/2300015881/scow/mubench_A/results/raw/v5_vec_reg_lat.csv

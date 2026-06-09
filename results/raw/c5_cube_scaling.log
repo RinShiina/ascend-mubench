@@ -1,0 +1,16 @@
+[C5] M=16 N=16 K=16 done
+[C5] M=32 N=16 K=16 done
+[C5] M=64 N=16 K=16 done
+[C5] M=128 N=16 K=16 done
+[C5] M=256 N=16 K=16 done
+[C5] M=16 N=16 K=16 done
+[C5] M=16 N=32 K=16 done
+[C5] M=16 N=64 K=16 done
+[C5] M=16 N=128 K=16 done
+[C5] M=16 N=256 K=16 done
+[C5] M=16 N=16 K=16 done
+[C5] M=16 N=16 K=32 done
+[C5] M=16 N=16 K=64 done
+[C5] M=16 N=16 K=128 done
+[C5] M=16 N=16 K=256 done
+[C5] 15 configs × 32 samples chain=1024 → /data/home/2300015881/scow/mubench_A/results/raw/c5_cube_scaling.csv

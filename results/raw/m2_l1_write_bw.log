@@ -1,0 +1,7 @@
+[M2] size=4096B repeats=24576 done
+[M2] size=16384B repeats=6144 done
+[M2] size=65536B repeats=1536 done
+[M2] size=131072B repeats=768 done
+[M2] size=262144B repeats=384 done
+[M2] size=524288B repeats=192 done
+[M2] 6 sizes × 32 samples → /data/home/2300015881/scow/mubench_A/results/raw/m2_l1_write_bw.csv

@@ -1,0 +1,6 @@
+buf_name,declared_kb,observed_kb
+UB,192,192
+L1,512,512
+L0A,64,64
+L0B,64,64
+L0C,128,128
