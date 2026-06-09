@@ -38,6 +38,11 @@ constexpr uint32_t C2_WARMUP    = 4;
 extern "C" __global__ __aicore__ void c2_kernel(GM_ADDR aGm, GM_ADDR bGm, GM_ADDR cGm,
                                                 GM_ADDR cyclesOut, GM_ADDR baseOut,
                                                 uint32_t numSamples) {
+    // 910B(分离架构, dav_c220) 核函数直调缺省按 AIV 下发, 执行 Mmad/LoadData/Fixpipe 会 aicore 异常(507015);
+    // 强制 Cube Only. 310P(__CCE_AICORE__==200) 非分离架构, 不需也无此设置 → guard 住不破其编译.
+#if __CCE_AICORE__ == 220
+    KERNEL_TASK_TYPE_DEFAULT(KERNEL_TYPE_AIC_ONLY);
+#endif
     GlobalTensor<half>     gA, gB;
     GlobalTensor<float>    gC;
     GlobalTensor<uint64_t> gmCycles, gmBase;

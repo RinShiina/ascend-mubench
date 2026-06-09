@@ -71,7 +71,7 @@ python3 scripts/plot.py         # 出 results/figures/ 下若干图
 - 隔离性：每个 bench 只测一种操作，PipeBarrier 严格隔离
 - 可控性：扫描参数（链长 / 数据量 / 重复次数）暴露规律
 - 可重复性：依 bench 类型 32-256 次取中位数（单点重复测量类 S1-S3/V1-V3/C1 用 256；拐点/容量扫描类 V4=64/V5=256/C3=32/C4=128/C5=32/M6=64/M8=64 /档；带宽类 M1-M5 用 32/size；M7 单 InitBuffer probe）
-- 可验证性：每个参数有物理上下界，超界即标红警告
+- 可验证性：每个参数有物理上下界，超界即标出告警
 - 防优化：dependency chain + 伪写回 GM
 
 ## 环境

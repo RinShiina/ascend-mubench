@@ -47,6 +47,11 @@ constexpr uint32_t C4_GM_SLOTS = 1;
 extern "C" __global__ __aicore__ void c4_kernel(GM_ADDR aGm, GM_ADDR bGm, GM_ADDR cGm,
                                                 GM_ADDR cycleL0A, GM_ADDR cycleL0B, GM_ADDR cycleL0C,
                                                 GM_ADDR baseMte1, GM_ADDR baseFix, uint32_t numSamples) {
+    // 910B(分离架构, dav_c220) 核函数直调缺省按 AIV 下发, 执行 Mmad/LoadData/Fixpipe 会 aicore 异常(507015);
+    // 强制 Cube Only. 310P(__CCE_AICORE__==200) 非分离架构, 不需也无此设置 → guard 住不破其编译.
+#if __CCE_AICORE__ == 220
+    KERNEL_TASK_TYPE_DEFAULT(KERNEL_TYPE_AIC_ONLY);
+#endif
     GlobalTensor<half>     gA, gB;
     GlobalTensor<float>    gC;
     GlobalTensor<uint64_t> gmA, gmB, gmC, gmBaseMte1, gmBaseFix;
